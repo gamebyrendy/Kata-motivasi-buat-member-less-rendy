@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kata Bijak Les Komputer</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      text-align: center;
+      max-width: 500px;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    h1 {
+      color: #ff4081;
+      font-size: 26px;
+      margin-bottom: 15px;
+    }
+
+    .quote {
+      font-size: 18px;
+      color: #333;
+      margin: 20px 0;
+      padding: 15px;
+      border-left: 5px solid #ff9800;
+      background: #fff3e0;
+      border-radius: 10px;
+      animation: bounce 1.5s infinite alternate;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 10px;
+      background: #4caf50;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #388e3c;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes bounce {
+      from {transform: translateY(0);}
+      to {transform: translateY(-5px);}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>✨ Kata Bijak Les Komputer ✨</h1>
+    <div id="quoteBox" class="quote">
+      Klik tombol di bawah untuk semangat baru!
+    </div>
+    <button onclick="newQuote()">Motivasi Lagi 🚀</button>
+  </div>
+
+  <script>
+    const quotes = [
+      "💻 Belajar komputer itu seperti main game, semakin sering latihan semakin jago levelnya.",
+      "🌟 Jangan takut salah saat mengetik atau coding, dari salah kita belajar menjadi benar.",
+      "🚀 Skill komputer adalah bekal masa depan, semakin rajin kamu sekarang, semakin mudah hidupmu nanti.",
+      "🔑 Setiap klik mouse hari ini adalah kunci menuju pintu sukses di masa depan.",
+      "🌈 Belajar komputer bukan cuma tentang mengetik, tapi melatih pikiran untuk lebih kreatif dan cerdas.",
+      "🏆 Orang sukses bukan karena pintar saja, tapi karena tidak berhenti belajar.",
+      "💡 Jangan berhenti saat lelah, berhentilah saat sudah bisa menguasai.",
+      "📚 Hari ini belajar komputer, besok kamu bisa jadi orang yang mengajar dunia."
+    ];
+
+    function newQuote() {
+      const randomIndex = Math.floor(Math.random() * quotes.length);
+      document.getElementById("quoteBox").innerText = quotes[randomIndex];
+    }
+  </script>
+</body>
+</html>
+
+
+
+
+
+
